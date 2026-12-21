@@ -65,7 +65,7 @@ No third-party files are known in this repository.
 | [@ethersproject/constants](https://www.npmjs.com/package/@ethersproject/constants/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
 | [@ethersproject/hash](https://www.npmjs.com/package/@ethersproject/hash/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
 | [@ethersproject/keccak256](https://www.npmjs.com/package/@ethersproject/keccak256/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
-| [@ethersproject/logger](https://www.npmjs.com/package/@ethersproject/logger/v/5.8.0) | 5.8.0 | npm | MIT | none in the package |
+| [@ethersproject/logger](https://www.npmjs.com/package/@ethersproject/logger/v/5.8.0) | 5.8.0 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [@ethersproject/networks](https://www.npmjs.com/package/@ethersproject/networks/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
 | [@ethersproject/properties](https://www.npmjs.com/package/@ethersproject/properties/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
 | [@ethersproject/rlp](https://www.npmjs.com/package/@ethersproject/rlp/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
@@ -75,8 +75,8 @@ No third-party files are known in this repository.
 | [@ethersproject/web](https://www.npmjs.com/package/@ethersproject/web/v/5.8.0) | 5.8.0 | npm | MIT | [dd569aea81](#text-dd569aea81) |
 | [@grpc/grpc-js](https://www.npmjs.com/package/@grpc/grpc-js/v/1.13.3) | 1.13.3 | npm | Apache-2.0 | [958e28cd3f](#text-958e28cd3f) |
 | [@grpc/proto-loader](https://www.npmjs.com/package/@grpc/proto-loader/v/0.7.15) | 0.7.15 | npm | Apache-2.0 | [958e28cd3f](#text-958e28cd3f) |
-| [@hashgraph/cryptography](https://www.npmjs.com/package/@hashgraph/cryptography/v/1.6.0) | 1.6.0 | npm | Apache-2.0 | none in the package |
-| [@hashgraph/proto](https://www.npmjs.com/package/@hashgraph/proto/v/2.17.0-beta.1) | 2.17.0-beta.1 | npm | Apache-2.0 | none in the package |
+| [@hashgraph/cryptography](https://www.npmjs.com/package/@hashgraph/cryptography/v/1.6.0) | 1.6.0 | npm | Apache-2.0 | none in the package; general text: [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) |
+| [@hashgraph/proto](https://www.npmjs.com/package/@hashgraph/proto/v/2.17.0-beta.1) | 2.17.0-beta.1 | npm | Apache-2.0 | none in the package; general text: [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) |
 | [@hashgraph/sdk](https://www.npmjs.com/package/@hashgraph/sdk/v/2.63.0) | 2.63.0 | npm | Apache-2.0 | [832fce0016](#text-832fce0016) |
 | [@isaacs/ttlcache](https://www.npmjs.com/package/@isaacs/ttlcache/v/1.4.1) | 1.4.1 | npm | ISC | [fa6eace961](#text-fa6eace961) |
 | [@istanbuljs/load-nyc-config](https://www.npmjs.com/package/@istanbuljs/load-nyc-config/v/1.1.0) | 1.1.0 | npm | ISC | [70204e456d](#text-70204e456d) |
@@ -114,21 +114,21 @@ No third-party files are known in this repository.
 | [@protobufjs/path](https://www.npmjs.com/package/@protobufjs/path/v/1.1.2) | 1.1.2 | npm | BSD-3-Clause | [578c7bc2f0](#text-578c7bc2f0) |
 | [@protobufjs/pool](https://www.npmjs.com/package/@protobufjs/pool/v/1.1.0) | 1.1.0 | npm | BSD-3-Clause | [578c7bc2f0](#text-578c7bc2f0) |
 | [@protobufjs/utf8](https://www.npmjs.com/package/@protobufjs/utf8/v/1.1.0) | 1.1.0 | npm | BSD-3-Clause | [578c7bc2f0](#text-578c7bc2f0) |
-| [@react-native/assets-registry](https://www.npmjs.com/package/@react-native/assets-registry/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/codegen](https://www.npmjs.com/package/@react-native/codegen/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/community-cli-plugin](https://www.npmjs.com/package/@react-native/community-cli-plugin/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
+| [@react-native/assets-registry](https://www.npmjs.com/package/@react-native/assets-registry/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/codegen](https://www.npmjs.com/package/@react-native/codegen/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/community-cli-plugin](https://www.npmjs.com/package/@react-native/community-cli-plugin/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [@react-native/debugger-frontend](https://www.npmjs.com/package/@react-native/debugger-frontend/v/0.79.1) | 0.79.1 | npm | BSD-3-Clause | [515557c60c](#text-515557c60c) |
-| [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/gradle-plugin](https://www.npmjs.com/package/@react-native/gradle-plugin/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/js-polyfills](https://www.npmjs.com/package/@react-native/js-polyfills/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/normalize-colors](https://www.npmjs.com/package/@react-native/normalize-colors/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
-| [@react-native/virtualized-lists](https://www.npmjs.com/package/@react-native/virtualized-lists/v/0.79.1) | 0.79.1 | npm | MIT | none in the package |
+| [@react-native/dev-middleware](https://www.npmjs.com/package/@react-native/dev-middleware/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/gradle-plugin](https://www.npmjs.com/package/@react-native/gradle-plugin/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/js-polyfills](https://www.npmjs.com/package/@react-native/js-polyfills/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/normalize-colors](https://www.npmjs.com/package/@react-native/normalize-colors/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [@react-native/virtualized-lists](https://www.npmjs.com/package/@react-native/virtualized-lists/v/0.79.1) | 0.79.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [@scarf/scarf](https://www.npmjs.com/package/@scarf/scarf/v/1.4.0) | 1.4.0 | npm | Apache-2.0 | [58835d1a90](#text-58835d1a90) |
 | [@sinclair/typebox](https://www.npmjs.com/package/@sinclair/typebox/v/0.27.8) | 0.27.8 | npm | MIT | [209a5b5c53](#text-209a5b5c53) |
 | [@sinonjs/commons](https://www.npmjs.com/package/@sinonjs/commons/v/3.0.1) | 3.0.1 | npm | BSD-3-Clause | [6cd7332599](#text-6cd7332599) |
 | [@sinonjs/fake-timers](https://www.npmjs.com/package/@sinonjs/fake-timers/v/10.3.0) | 10.3.0 | npm | BSD-3-Clause | [bdbe746dcd](#text-bdbe746dcd) |
 | [@tokenizer/inflate](https://www.npmjs.com/package/@tokenizer/inflate/v/0.2.7) | 0.2.7 | npm | MIT | [5b0fa75904](#text-5b0fa75904) |
-| [@tokenizer/token](https://www.npmjs.com/package/@tokenizer/token/v/0.3.0) | 0.3.0 | npm | MIT | none in the package |
+| [@tokenizer/token](https://www.npmjs.com/package/@tokenizer/token/v/0.3.0) | 0.3.0 | npm | MIT | [354e5a0ede](#text-354e5a0ede) |
 | [@types/babel__core](https://www.npmjs.com/package/@types/babel__core/v/7.20.5) | 7.20.5 | npm | MIT | [1f17794ed0](#text-1f17794ed0) |
 | [@types/babel__generator](https://www.npmjs.com/package/@types/babel__generator/v/7.27.0) | 7.27.0 | npm | MIT | [1f17794ed0](#text-1f17794ed0) |
 | [@types/babel__template](https://www.npmjs.com/package/@types/babel__template/v/7.4.4) | 7.4.4 | npm | MIT | [1f17794ed0](#text-1f17794ed0) |
@@ -173,9 +173,9 @@ No third-party files are known in this repository.
 | [body-parser](https://www.npmjs.com/package/body-parser/v/2.2.0) | 2.2.0 | npm | MIT | [c4717edb43](#text-c4717edb43) |
 | [brace-expansion](https://www.npmjs.com/package/brace-expansion/v/1.1.11) | 1.1.11 | npm | MIT | [1b9a7fa5c7](#text-1b9a7fa5c7) |
 | [braces](https://www.npmjs.com/package/braces/v/3.0.3) | 3.0.3 | npm | MIT | [c3d5b9c4c2](#text-c3d5b9c4c2) |
-| [brorand](https://www.npmjs.com/package/brorand/v/1.1.0) | 1.1.0 | npm | MIT | none in the package |
+| [brorand](https://www.npmjs.com/package/brorand/v/1.1.0) | 1.1.0 | npm | MIT | [7e261c6481](#text-7e261c6481) |
 | [browserslist](https://www.npmjs.com/package/browserslist/v/4.24.4) | 4.24.4 | npm | MIT | [37847e8ff2](#text-37847e8ff2) |
-| [bser](https://www.npmjs.com/package/bser/v/2.1.1) | 2.1.1 | npm | Apache-2.0 | none in the package |
+| [bser](https://www.npmjs.com/package/bser/v/2.1.1) | 2.1.1 | npm | Apache-2.0 | none in the package; general text: [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) |
 | [buffer](https://www.npmjs.com/package/buffer/v/6.0.3) | 6.0.3 | npm | MIT | [6858113bf4](#text-6858113bf4) |
 | [buffer-from](https://www.npmjs.com/package/buffer-from/v/1.1.2) | 1.1.2 | npm | MIT | [859f2000e0](#text-859f2000e0) |
 | [busboy](https://www.npmjs.com/package/busboy/v/1.6.0) | 1.6.0 | npm | MIT | [4fa2c74689](#text-4fa2c74689) |
@@ -223,7 +223,7 @@ No third-party files are known in this repository.
 | [dunder-proto](https://www.npmjs.com/package/dunder-proto/v/1.0.1) | 1.0.1 | npm | MIT | [c26db40f2d](#text-c26db40f2d) |
 | [ee-first](https://www.npmjs.com/package/ee-first/v/1.1.1) | 1.1.1 | npm | MIT | [1edfdafc88](#text-1edfdafc88) |
 | [electron-to-chromium](https://www.npmjs.com/package/electron-to-chromium/v/1.5.140) | 1.5.140 | npm | ISC | [dccfefa2b9](#text-dccfefa2b9) |
-| [elliptic](https://www.npmjs.com/package/elliptic/v/6.6.1) | 6.6.1 | npm | MIT | none in the package |
+| [elliptic](https://www.npmjs.com/package/elliptic/v/6.6.1) | 6.6.1 | npm | MIT | [562a272df4](#text-562a272df4) |
 | [emoji-regex](https://www.npmjs.com/package/emoji-regex/v/8.0.0) | 8.0.0 | npm | MIT | [5469f0d9b3](#text-5469f0d9b3) |
 | [encodeurl](https://www.npmjs.com/package/encodeurl/v/1.0.2) | 1.0.2 | npm | MIT | [fc978afb28](#text-fc978afb28) |
 | [encodeurl](https://www.npmjs.com/package/encodeurl/v/2.0.0) | 2.0.0 | npm | MIT | [fc978afb28](#text-fc978afb28) |
@@ -243,12 +243,12 @@ No third-party files are known in this repository.
 | [event-target-shim](https://www.npmjs.com/package/event-target-shim/v/5.0.1) | 5.0.1 | npm | MIT | [0d8ac0762e](#text-0d8ac0762e) |
 | [exponential-backoff](https://www.npmjs.com/package/exponential-backoff/v/3.1.2) | 3.1.2 | npm | Apache-2.0 | [3d67048f20](#text-3d67048f20) |
 | [express](https://www.npmjs.com/package/express/v/5.1.0) | 5.1.0 | npm | MIT | [6fda33232a](#text-6fda33232a) |
-| [fast-base64-decode](https://www.npmjs.com/package/fast-base64-decode/v/1.0.0) | 1.0.0 | npm | MIT | none in the package |
+| [fast-base64-decode](https://www.npmjs.com/package/fast-base64-decode/v/1.0.0) | 1.0.0 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [fast-copy](https://www.npmjs.com/package/fast-copy/v/3.0.2) | 3.0.2 | npm | MIT | [5a720a59f9](#text-5a720a59f9) |
 | [fast-json-stable-stringify](https://www.npmjs.com/package/fast-json-stable-stringify/v/2.1.0) | 2.1.0 | npm | MIT | [960b3ca04b](#text-960b3ca04b) |
 | [fast-redact](https://www.npmjs.com/package/fast-redact/v/3.5.0) | 3.5.0 | npm | MIT | [310f9b695f](#text-310f9b695f) |
 | [fast-safe-stringify](https://www.npmjs.com/package/fast-safe-stringify/v/2.1.1) | 2.1.1 | npm | MIT | [314bd97b66](#text-314bd97b66) |
-| [fb-watchman](https://www.npmjs.com/package/fb-watchman/v/2.0.2) | 2.0.2 | npm | Apache-2.0 | none in the package |
+| [fb-watchman](https://www.npmjs.com/package/fb-watchman/v/2.0.2) | 2.0.2 | npm | Apache-2.0 | none in the package; general text: [Apache-2.0](https://spdx.org/licenses/Apache-2.0.html) |
 | [fflate](https://www.npmjs.com/package/fflate/v/0.8.2) | 0.8.2 | npm | MIT | [3e1b761888](#text-3e1b761888) |
 | [file-type](https://www.npmjs.com/package/file-type/v/20.4.1) | 20.4.1 | npm | MIT | [6d0ffe2432](#text-6d0ffe2432) |
 | [fill-range](https://www.npmjs.com/package/fill-range/v/7.1.1) | 7.1.1 | npm | MIT | [c3d5b9c4c2](#text-c3d5b9c4c2) |
@@ -276,18 +276,18 @@ No third-party files are known in this repository.
 | [has-flag](https://www.npmjs.com/package/has-flag/v/4.0.0) | 4.0.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
 | [has-symbols](https://www.npmjs.com/package/has-symbols/v/1.1.0) | 1.1.0 | npm | MIT | [09d4da7c25](#text-09d4da7c25) |
 | [has-tostringtag](https://www.npmjs.com/package/has-tostringtag/v/1.0.2) | 1.0.2 | npm | MIT | [659890c362](#text-659890c362) |
-| [hash.js](https://www.npmjs.com/package/hash.js/v/1.1.7) | 1.1.7 | npm | MIT | none in the package |
+| [hash.js](https://www.npmjs.com/package/hash.js/v/1.1.7) | 1.1.7 | npm | MIT | [7e261c6481](#text-7e261c6481) |
 | [hasown](https://www.npmjs.com/package/hasown/v/2.0.2) | 2.0.2 | npm | MIT | [0dd525732c](#text-0dd525732c) |
 | [help-me](https://www.npmjs.com/package/help-me/v/5.0.0) | 5.0.0 | npm | MIT | [16950f920c](#text-16950f920c) |
 | [hermes-estree](https://www.npmjs.com/package/hermes-estree/v/0.25.1) | 0.25.1 | npm | MIT | [69793ded75](#text-69793ded75) |
 | [hermes-parser](https://www.npmjs.com/package/hermes-parser/v/0.25.1) | 0.25.1 | npm | MIT | [69793ded75](#text-69793ded75) |
-| [hmac-drbg](https://www.npmjs.com/package/hmac-drbg/v/1.0.1) | 1.0.1 | npm | MIT | none in the package |
+| [hmac-drbg](https://www.npmjs.com/package/hmac-drbg/v/1.0.1) | 1.0.1 | npm | MIT | [bec0c6366f](#text-bec0c6366f) |
 | [http-errors](https://www.npmjs.com/package/http-errors/v/2.0.0) | 2.0.0 | npm | MIT | [c3d9ee39f8](#text-c3d9ee39f8) |
 | [iconv-lite](https://www.npmjs.com/package/iconv-lite/v/0.6.3) | 0.6.3 | npm | MIT | [2260abee78](#text-2260abee78) |
 | [ieee754](https://www.npmjs.com/package/ieee754/v/1.2.1) | 1.2.1 | npm | BSD-3-Clause | [d8441ea493](#text-d8441ea493) |
 | [image-size](https://www.npmjs.com/package/image-size/v/1.2.1) | 1.2.1 | npm | MIT | [236c851d01](#text-236c851d01) |
 | [import-fresh](https://www.npmjs.com/package/import-fresh/v/2.0.0) | 2.0.0 | npm | MIT | [cd75fd0577](#text-cd75fd0577) |
-| [imurmurhash](https://www.npmjs.com/package/imurmurhash/v/0.1.4) | 0.1.4 | npm | MIT | none in the package |
+| [imurmurhash](https://www.npmjs.com/package/imurmurhash/v/0.1.4) | 0.1.4 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [inflight](https://www.npmjs.com/package/inflight/v/1.0.6) | 1.0.6 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [inherits](https://www.npmjs.com/package/inherits/v/2.0.4) | 2.0.4 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [invariant](https://www.npmjs.com/package/invariant/v/2.2.4) | 2.2.4 | npm | MIT | [b21c0113de](#text-b21c0113de) |
@@ -299,7 +299,7 @@ No third-party files are known in this repository.
 | [is-number](https://www.npmjs.com/package/is-number/v/7.0.0) | 7.0.0 | npm | MIT | [c3d5b9c4c2](#text-c3d5b9c4c2) |
 | [is-promise](https://www.npmjs.com/package/is-promise/v/4.0.0) | 4.0.0 | npm | MIT | [e79b682d38](#text-e79b682d38) |
 | [is-wsl](https://www.npmjs.com/package/is-wsl/v/2.2.0) | 2.2.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
-| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | none in the package |
+| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | [ce22d78fcb](#text-ce22d78fcb) |
 | [istanbul-lib-coverage](https://www.npmjs.com/package/istanbul-lib-coverage/v/3.2.2) | 3.2.2 | npm | BSD-3-Clause | [341aa1fff5](#text-341aa1fff5) |
 | [istanbul-lib-instrument](https://www.npmjs.com/package/istanbul-lib-instrument/v/5.2.1) | 5.2.1 | npm | BSD-3-Clause | [341aa1fff5](#text-341aa1fff5) |
 | [iterare](https://www.npmjs.com/package/iterare/v/1.2.1) | 1.2.1 | npm | ISC | [c850520557](#text-c850520557) |
@@ -341,20 +341,20 @@ No third-party files are known in this repository.
 | [memoize-one](https://www.npmjs.com/package/memoize-one/v/5.2.1) | 5.2.1 | npm | MIT | [59e3181881](#text-59e3181881) |
 | [merge-descriptors](https://www.npmjs.com/package/merge-descriptors/v/2.0.0) | 2.0.0 | npm | MIT | [d826976de8](#text-d826976de8) |
 | [merge-stream](https://www.npmjs.com/package/merge-stream/v/2.0.0) | 2.0.0 | npm | MIT | [9350ea491c](#text-9350ea491c) |
-| [metro](https://www.npmjs.com/package/metro/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-babel-transformer](https://www.npmjs.com/package/metro-babel-transformer/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-cache](https://www.npmjs.com/package/metro-cache/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-cache-key](https://www.npmjs.com/package/metro-cache-key/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-config](https://www.npmjs.com/package/metro-config/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-core](https://www.npmjs.com/package/metro-core/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-file-map](https://www.npmjs.com/package/metro-file-map/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-minify-terser](https://www.npmjs.com/package/metro-minify-terser/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-resolver](https://www.npmjs.com/package/metro-resolver/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-runtime](https://www.npmjs.com/package/metro-runtime/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-source-map](https://www.npmjs.com/package/metro-source-map/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-symbolicate](https://www.npmjs.com/package/metro-symbolicate/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-transform-plugins](https://www.npmjs.com/package/metro-transform-plugins/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
-| [metro-transform-worker](https://www.npmjs.com/package/metro-transform-worker/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
+| [metro](https://www.npmjs.com/package/metro/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-babel-transformer](https://www.npmjs.com/package/metro-babel-transformer/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-cache](https://www.npmjs.com/package/metro-cache/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-cache-key](https://www.npmjs.com/package/metro-cache-key/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-config](https://www.npmjs.com/package/metro-config/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-core](https://www.npmjs.com/package/metro-core/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-file-map](https://www.npmjs.com/package/metro-file-map/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-minify-terser](https://www.npmjs.com/package/metro-minify-terser/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-resolver](https://www.npmjs.com/package/metro-resolver/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-runtime](https://www.npmjs.com/package/metro-runtime/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-source-map](https://www.npmjs.com/package/metro-source-map/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-symbolicate](https://www.npmjs.com/package/metro-symbolicate/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-transform-plugins](https://www.npmjs.com/package/metro-transform-plugins/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
+| [metro-transform-worker](https://www.npmjs.com/package/metro-transform-worker/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [micromatch](https://www.npmjs.com/package/micromatch/v/4.0.8) | 4.0.8 | npm | MIT | [c3d5b9c4c2](#text-c3d5b9c4c2) |
 | [mime](https://www.npmjs.com/package/mime/v/1.6.0) | 1.6.0 | npm | MIT | [4c89b39b73](#text-4c89b39b73) |
 | [mime-db](https://www.npmjs.com/package/mime-db/v/1.52.0) | 1.52.0 | npm | MIT | [b87fe11c7d](#text-b87fe11c7d) |
@@ -362,7 +362,7 @@ No third-party files are known in this repository.
 | [mime-types](https://www.npmjs.com/package/mime-types/v/2.1.35) | 2.1.35 | npm | MIT | [167b1b8a28](#text-167b1b8a28) |
 | [mime-types](https://www.npmjs.com/package/mime-types/v/3.0.1) | 3.0.1 | npm | MIT | [167b1b8a28](#text-167b1b8a28) |
 | [minimalistic-assert](https://www.npmjs.com/package/minimalistic-assert/v/1.0.1) | 1.0.1 | npm | ISC | [cf7d6a83cb](#text-cf7d6a83cb) |
-| [minimalistic-crypto-utils](https://www.npmjs.com/package/minimalistic-crypto-utils/v/1.0.1) | 1.0.1 | npm | MIT | none in the package |
+| [minimalistic-crypto-utils](https://www.npmjs.com/package/minimalistic-crypto-utils/v/1.0.1) | 1.0.1 | npm | MIT | [ca3b40e71e](#text-ca3b40e71e) |
 | [minimatch](https://www.npmjs.com/package/minimatch/v/3.1.2) | 3.1.2 | npm | ISC | [338948ed75](#text-338948ed75) |
 | [minimist](https://www.npmjs.com/package/minimist/v/1.2.8) | 1.2.8 | npm | MIT | [3a0e5d4f54](#text-3a0e5d4f54) |
 | [mkdirp](https://www.npmjs.com/package/mkdirp/v/0.5.6) | 0.5.6 | npm | MIT | [acd4d5e06d](#text-acd4d5e06d) |
@@ -376,7 +376,7 @@ No third-party files are known in this repository.
 | [node-releases](https://www.npmjs.com/package/node-releases/v/2.0.19) | 2.0.19 | npm | MIT | [a70b768dec](#text-a70b768dec) |
 | [normalize-path](https://www.npmjs.com/package/normalize-path/v/3.0.0) | 3.0.0 | npm | MIT | [53840f9417](#text-53840f9417) |
 | [nullthrows](https://www.npmjs.com/package/nullthrows/v/1.1.1) | 1.1.1 | npm | MIT | [34d158497b](#text-34d158497b) |
-| [ob1](https://www.npmjs.com/package/ob1/v/0.82.1) | 0.82.1 | npm | MIT | none in the package |
+| [ob1](https://www.npmjs.com/package/ob1/v/0.82.1) | 0.82.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [object-assign](https://www.npmjs.com/package/object-assign/v/4.1.1) | 4.1.1 | npm | MIT | [cd75fd0577](#text-cd75fd0577) |
 | [object-inspect](https://www.npmjs.com/package/object-inspect/v/1.13.4) | 1.13.4 | npm | MIT | [4c3837339c](#text-4c3837339c) |
 | [on-exit-leak-free](https://www.npmjs.com/package/on-exit-leak-free/v/2.1.2) | 2.1.2 | npm | MIT | [177ad2e407](#text-177ad2e407) |
@@ -2017,6 +2017,24 @@ COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER I
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+### Text 354e5a0ede
+
+Of @tokenizer/token 0.3.0
+
+~~~text
+## Licence
+
+(The MIT License)
+
+Copyright (c) 2020 Borewit
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the 'Software'), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 ### Text 1f17794ed0
 
 Of @types/babel__core 7.20.5, @types/babel__generator 7.27.0, @types/babel__template 7.4.4, @types/babel__traverse 7.20.7, @types/graceful-fs 4.1.9, @types/istanbul-lib-coverage 2.0.6, @types/istanbul-lib-report 3.0.3, @types/istanbul-reports 3.0.4, @types/node 22.14.1, @types/stack-utils 2.0.3, @types/yargs 17.0.33, @types/yargs-parser 21.0.3
@@ -2923,6 +2941,37 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+~~~
+
+### Text 7e261c6481
+
+Of brorand 1.1.0, hash.js 1.1.7
+
+~~~text
+#### LICENSE
+
+This software is licensed under the MIT License.
+
+Copyright Fedor Indutny, 2014.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
 ### Text 37847e8ff2
@@ -4571,6 +4620,43 @@ Permission to use, copy, modify, and/or distribute this software for any purpose
 THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
 ~~~
 
+### Text 562a272df4
+
+Of elliptic 6.6.1
+
+~~~text
+#### LICENSE
+
+This software is licensed under the MIT License.
+
+Copyright Fedor Indutny, 2014.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+[0]: http://tools.ietf.org/html/rfc6979
+[1]: https://github.com/indutny/bn.js
+[2]: https://github.com/indutny/hash.js
+[3]: https://github.com/bitchan/eccrypto
+[4]: https://github.com/wanderer/secp256k1-node
+~~~
+
 ### Text 5469f0d9b3
 
 Of emoji-regex 8.0.0, jsesc 3.1.0, utf8 3.0.0
@@ -6115,6 +6201,39 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ~~~
 
+### Text bec0c6366f
+
+Of hmac-drbg 1.0.1
+
+~~~text
+#### LICENSE
+
+This software is licensed under the MIT License.
+
+Copyright Fedor Indutny, 2017.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+[0]: http://csrc.nist.gov/groups/ST/toolkit/documents/rng/HashBlockCipherDRBG.pdf
+~~~
+
 ### Text c3d9ee39f8
 
 Of http-errors 2.0.0
@@ -6333,6 +6452,36 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+~~~
+
+### Text ce22d78fcb
+
+Of isarray 1.0.0
+
+~~~text
+## License
+
+(MIT)
+
+Copyright (c) 2013 Julian Gruber &lt;julian@juliangruber.com&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ~~~
 
 ### Text 341aa1fff5
@@ -7240,6 +7389,43 @@ INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
 LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE
 OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
 PERFORMANCE OF THIS SOFTWARE.
+~~~
+
+### Text ca3b40e71e
+
+Of minimalistic-crypto-utils 1.0.1
+
+~~~text
+#### LICENSE
+
+This software is licensed under the MIT License.
+
+Copyright Fedor Indutny, 2017.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to permit
+persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+[0]: http://tools.ietf.org/html/rfc6979
+[1]: https://github.com/indutny/bn.js
+[2]: https://github.com/indutny/hash.js
+[3]: https://github.com/bitchan/eccrypto
+[4]: https://github.com/wanderer/secp256k1-node
 ~~~
 
 ### Text acd4d5e06d
